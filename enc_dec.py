@@ -19,7 +19,7 @@ class Decoder(nn.Module):
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         super(Decoder, self).__init__(*args, **kwargs)
 
-    def forward(self, X, *args):
+    def forward(self, X, state):
         raise NotImplementedError
 
     def init_state(self, enc_outputs, *args):
